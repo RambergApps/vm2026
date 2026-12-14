@@ -15,7 +15,6 @@
         "utcDate": "2026-06-28T19:00:00Z",
         "fd_match_id": 537417,
         "fifa_event_id": "400021518",
-        "avanserer": "Canada",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -31,7 +30,6 @@
         "utcDate": "2026-06-29T20:30:00Z",
         "fd_match_id": 537415,
         "fifa_event_id": "400021513",
-        "avanserer": "Paraguay",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -47,7 +45,6 @@
         "utcDate": "2026-06-30T01:00:00Z",
         "fd_match_id": 537418,
         "fifa_event_id": "400021522",
-        "avanserer": "Morocco",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -63,7 +60,6 @@
         "utcDate": "2026-06-29T17:00:00Z",
         "fd_match_id": 537423,
         "fifa_event_id": "400021516",
-        "avanserer": "Brazil",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -79,7 +75,6 @@
         "utcDate": "2026-06-30T21:00:00Z",
         "fd_match_id": 537416,
         "fifa_event_id": "400021523",
-        "avanserer": "France",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -95,7 +90,6 @@
         "utcDate": "2026-06-30T17:00:00Z",
         "fd_match_id": 537424,
         "fifa_event_id": "400021514",
-        "avanserer": "Norway",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -111,7 +105,6 @@
         "utcDate": "2026-07-01T02:00:00Z",
         "fd_match_id": 537425,
         "fifa_event_id": "400021520",
-        "avanserer": "Mexico",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -127,7 +120,6 @@
         "utcDate": "2026-07-01T16:00:00Z",
         "fd_match_id": 537426,
         "fifa_event_id": "400021512",
-        "avanserer": "England",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -143,7 +135,6 @@
         "utcDate": "2026-07-02T00:00:00Z",
         "fd_match_id": 537421,
         "fifa_event_id": "400021524",
-        "avanserer": "USA",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -159,7 +150,6 @@
         "utcDate": "2026-07-01T20:00:00Z",
         "fd_match_id": 537422,
         "fifa_event_id": "400021525",
-        "avanserer": "Belgium",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -175,7 +165,6 @@
         "utcDate": "2026-07-02T23:00:00Z",
         "fd_match_id": 537419,
         "fifa_event_id": "400021526",
-        "avanserer": "Portugal",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -191,7 +180,6 @@
         "utcDate": "2026-07-02T19:00:00Z",
         "fd_match_id": 537420,
         "fifa_event_id": "400021519",
-        "avanserer": "Spain",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -207,7 +195,6 @@
         "utcDate": "2026-07-03T03:00:00Z",
         "fd_match_id": 537429,
         "fifa_event_id": "400021527",
-        "avanserer": "Switzerland",
         "tippebar": false,
         "tippe_status": "startet"
       },
@@ -255,7 +242,6 @@
         "utcDate": "2026-07-03T18:00:00Z",
         "fd_match_id": 537428,
         "fifa_event_id": "400021515",
-        "avanserer": "Egypt",
         "tippebar": false,
         "tippe_status": "startet"
       }
@@ -316,14 +302,13 @@
         "id": "Mexico_England_2026_07_05",
         "hjemme": "Mexico",
         "borte": "England",
-        "dato": "2026-07-06",
+        "dato": "2026-07-05",
         "info": "Kampoppsett bekreftet",
         "match_no": 92,
         "slot_hjemme": "W79",
         "slot_borte": "W80",
         "utcDate": "2026-07-06T01:00:00Z",
-        "fd_match_id": 537378,
-        "avanserer": "England",
+        "fifa_event_id": "400021531",
         "tippebar": false,
         "tippe_status": "startet"
       },
